@@ -1,0 +1,286 @@
+﻿LISTA PARA COLAR NO ESTUDEI - Edital verticalizado da Tati (Nutricionista)
+Uma matéria por vez: crie a disciplina no Estudei, copie só as linhas numeradas (sem a linha ########) e cole.
+Deixe "Remover a numeração do nome" desmarcado.
+
+######## Língua Portuguesa ########
+1. Leitura e interpretação
+1.1 Compreensão e interpretação de textos (literários e não literários); ideia central, tese e argumentos
+1.2 Informações explícitas e inferências; pressupostos e subentendidos
+1.3 Tipologia textual: narrativa, descritiva, argumentativa, expositiva, injuntiva e dialogal
+1.4 Gêneros textuais e suas características
+1.5 Coesão e coerência: referenciação, substituição, repetição, elipse e conectores
+1.6 Funções da linguagem (Araguaína)
+1.7 Variação linguística e níveis de linguagem
+1.8 Paráfrase e reescrita de frases e parágrafos mantendo o sentido
+2. Morfologia
+2.1 Estrutura e formação de palavras (derivação e composição)
+2.2 Classes de palavras: substantivo, adjetivo, artigo, numeral, pronome, verbo, advérbio, preposição, conjunção, interjeição
+2.3 Pronomes relativos e colocação pronominal (próclise, mesóclise, ênclise)
+2.4 Verbos: flexão, tempos e modos, correlação verbal e formas nominais
+2.5 Conjunções e o valor semântico dos conectores (causa, concessão, condição, conclusão...)
+3. Sintaxe
+3.1 Frase, oração e período; termos essenciais, integrantes e acessórios
+3.2 Vozes verbais e partícula apassivadora “se”
+3.3 Coordenação e subordinação (substantivas, adjetivas restritivas/explicativas, adverbiais)
+3.4 Concordância verbal e nominal
+3.5 Regência verbal e nominal
+3.6 Crase: casos obrigatórios, proibidos e facultativos
+3.7 Pontuação: vírgula, ponto e vírgula, dois-pontos, travessão, aspas e parênteses
+4. Semântica, ortografia e estilística
+4.1 Ortografia oficial e acentuação gráfica
+4.2 Sinonímia, antonímia, paronímia, homonímia, hiperônimos e hipônimos
+4.3 Denotação e conotação; polissemia e ambiguidade
+4.4 Figuras de linguagem e vícios de linguagem (Redenção cobra vícios)
+
+######## Raciocínio Lógico e Matemático ########
+1. Lógica
+1.1 Proposições, conectivos e tabela-verdade
+1.2 Equivalências lógicas e negação de proposições (inclusive “todo”, “algum”, “nenhum”)
+1.3 Argumentação, lógica dedutiva e diagramas lógicos
+1.4 Associação lógica entre pessoas, lugares e objetos; princípio da regressão/reversão
+1.5 Sequências de números, letras e figuras; calendários
+2. Matemática básica
+2.1 Conjuntos e operações (união, interseção, diferença) e diagramas de Venn
+2.2 Números inteiros, racionais e reais; frações e porcentagem
+2.3 Razão, proporção e regra de três (direta e inversa)
+2.4 Medidas de comprimento, área, volume, massa e tempo
+2.5 Álgebra básica e sistemas lineares; PA e PG
+2.6 Análise combinatória e probabilidade
+2.7 Geometria básica: ângulos, triângulos, polígonos, perímetro e área
+2.8 Estatística básica: média, moda, mediana e desvio padrão; leitura de gráficos e tabelas
+
+######## Noções de Informática ########
+1. Hardware: dispositivos de entrada, saída e armazenamento; periféricos; impressoras
+2. Windows (10/11): pastas, arquivos, atalhos, lixeira, configurações básicas
+3. Word / Writer: formatação, atalhos, tabelas
+4. Excel / Calc: fórmulas básicas (SOMA, MÉDIA, SE, PROCV), referências relativas e absolutas
+5. PowerPoint / Impress
+6. Internet, intranet, navegadores, buscadores e redes sociais
+7. Correio eletrônico (Outlook, webmail, eM Client): CC, CCO, anexos
+8. Segurança: vírus, phishing, backup, senhas
+
+######## Conhecimentos Gerais, Atualidades e Município ########
+1. Atualidades: economia, política, tecnologia, meio ambiente e sustentabilidade
+2. História, geografia e cultura do Estado (TO ou PA) e do município
+3. Emancipação política, Poder Executivo e Legislativo municipal
+4. Lei Orgânica do Município
+
+######## Noções de Direito Constitucional e Administrativo ########
+1. Princípios fundamentais e direitos e garantias fundamentais (CF/88)
+2. Organização do Estado e da Administração Pública (art. 37 e seguintes)
+3. Princípios da Administração (LIMPE), atos administrativos e poderes
+4. Agentes públicos, acumulação de cargos e improbidade administrativa
+5. Noções de licitações (Lei nº 14.133/2021)
+
+######## Legislação do SUS e Saúde Coletiva ########
+1. Constituição e leis orgânicas
+1.1 CF/88: Seguridade Social e Saúde, arts. 194 a 200 (Canaã cobra desde o art. 194)
+1.2 Princípios doutrinários (universalidade, integralidade, equidade) e organizativos (descentralização, regionalização, hierarquização, participação social)
+1.3 Lei nº 8.080/1990: objetivos, atribuições, competências, subsistemas
+1.4 Lei nº 8.142/1990: Conselhos e Conferências de Saúde; transferências de recursos
+1.5 Decreto nº 7.508/2011: Regiões de Saúde, RAS, Mapa da Saúde, COAP, RENASES
+1.6 Lei Complementar nº 141/2012: financiamento e percentuais mínimos (Araguaína)
+2. Normas e políticas
+2.1 Política Nacional de Humanização (HumanizaSUS)
+2.2 Resolução CNS nº 553/2017: carta dos direitos e deveres da pessoa usuária
+2.3 RDC Anvisa nº 63/2011: boas práticas de funcionamento dos serviços de saúde
+2.4 RDC Anvisa nº 36/2013: segurança do paciente
+2.5 Sistema de planejamento do SUS: normativo e estratégico situacional
+2.6 Níveis de atenção e estrutura institucional (União, Estados e Municípios)
+3. Atenção Primária e Vigilância
+3.1 PNAB (Portaria nº 2.436/2017, hoje na Portaria de Consolidação nº 2/2017) e Estratégia Saúde da Família
+3.2 eMulti (Portaria GM/MS nº 635/2023), que substituiu o antigo NASF, e o papel do nutricionista
+3.3 Matriciamento, trabalho interdisciplinar e intersetorialidade
+3.4 Sistemas de Informação em Saúde
+3.5 Vigilância epidemiológica, sanitária e ambiental; notificação compulsória e surtos
+
+######## Redação (Prova Discursiva) ########
+1. Estrutura do texto dissertativo-argumentativo (introdução, 2 desenvolvimentos, conclusão)
+2. Temas da área: insegurança alimentar, obesidade infantil, ultraprocessados, PNAE, aleitamento, SUS
+3. Treino com 1 redação por semana, corrigida por grade de critérios
+
+######## Nutrição Básica, Bioquímica e Metabolismo ########
+1. Fisiologia do trato gastrointestinal
+1.1 Anatomofisiologia do sistema digestório e das glândulas anexas (fígado, vesícula, pâncreas)
+1.2 Motilidade, deglutição e controle hormonal (gastrina, secretina, CCK)
+1.3 Mecanismos de absorção; barreira intestinal e microbiota
+2. Macronutrientes
+2.1 Carboidratos: classificação, digestão, absorção, fontes e funções
+2.2 Metabolismo: glicólise, Krebs, cadeia respiratória, glicogênese, glicogenólise, gliconeogênese
+2.3 Fibras solúveis e insolúveis; índice e carga glicêmica
+2.4 Lipídios: classificação, ácidos graxos essenciais (ômega-3 e 6), digestão e micelas
+2.5 Lipoproteínas (quilomícrons, VLDL, LDL, HDL), beta-oxidação, cetogênese e lipogênese
+2.6 Proteínas: aminoácidos, valor biológico, digestibilidade, escore e aminoácido limitante
+2.7 Metabolismo proteico, ciclo da ureia e balanço nitrogenado; marasmo e kwashiorkor
+3. Micronutrientes e água
+3.1 Vitaminas lipossolúveis (A, D, E, K): funções, fontes, carência e toxicidade
+3.2 Vitaminas hidrossolúveis (complexo B e C): coenzimas e carências (beribéri, pelagra, escorbuto, anemia megaloblástica)
+3.3 Macrominerais e microminerais; biodisponibilidade, fatores promotores e antinutricionais
+3.4 Água corporal, compartimentos e equilíbrio hidroeletrolítico
+4. Necessidades e recomendações
+4.1 DRIs: EAR, RDA, AI, UL e AMDR (saber a definição de cada uma é questão certa)
+4.2 TMB, GET e cálculo do VET; equações de estimativa
+4.3 Requerimentos de energia e proteína; dose inócua de proteína (Redenção)
+4.4 Pirâmide alimentar e grupos básicos de alimentos (Canaã Clínico, Redenção)
+4.5 Uso de tabelas de composição de alimentos (TACO, IBGE)
+
+######## Avaliação Nutricional ########
+1. Antropometria e composição corporal
+1.1 Métodos diretos e indiretos; técnicas de pesagem e medição
+1.2 IMC (adulto e idoso), circunferência da cintura, RCQ
+1.3 CB, CMB, AMB e dobras cutâneas; bioimpedância
+2. Bioquímica e semiologia
+2.1 Hemograma e anemias; albumina, pré-albumina e transferrina
+2.2 Glicemia, TOTG, HbA1c; perfil lipídico
+2.3 Função renal (ureia, creatinina, TFG) e hepática (AST, ALT, GGT, FA, bilirrubinas)
+2.4 Exame físico nutricional: sinais de carência em cabelo, olhos, boca, pele e unhas
+3. Consumo alimentar e triagem
+3.1 R24h, registro alimentar, QFA e história dietética: vantagens e limitações
+3.2 Triagem: NRS-2002, MUST, MAN (idoso) e ASG
+3.3 Diagnóstico nutricional e sistematização do cuidado
+3.4 Avaliação de coletividades e indicadores do estado nutricional da população
+
+######## Nutrição nos Ciclos da Vida e Materno-Infantil ########
+1. Gestação e lactação
+1.1 Alterações fisiológicas da gestação e ganho de peso gestacional pelo IMC pré-gestacional
+1.2 Recomendações de energia, proteína, ferro, ácido fólico, cálcio e iodo
+1.3 Náuseas, pirose, constipação; DMG e pré-eclâmpsia; gestante adolescente
+1.4 Fisiologia da lactação; colostro, leite de transição e maduro; manejo de dificuldades
+2. Infância
+2.1 Aleitamento materno exclusivo até 6 meses e continuado até 2 anos ou mais
+2.2 Alimentação complementar e Guia Alimentar para Crianças Menores de 2 Anos
+2.3 Curvas e escores-z da OMS (P/I, E/I, P/E, IMC/I)
+2.4 Indicadores de crescimento; distúrbios do crescimento: conceito e classificação (Redenção)
+2.5 Pré-escolar e escolar: neofobia, formação de hábitos; prematuro e baixo peso
+3. Adolescente, adulto e idoso
+3.1 Estirão, necessidades aumentadas e comportamento alimentar do adolescente
+3.2 Envelhecimento: alterações fisiológicas, sarcopenia, desidratação e constipação
+3.3 IMC do idoso, disfagia, declínio cognitivo e ILPI
+
+######## Nutrição Clínica e Dietoterapia ########
+1. Base
+1.1 Abordagem do paciente hospitalizado e ambulatorial; prontuário e evolução
+1.2 Dietas hospitalares por consistência e por composição química
+1.3 Resposta metabólica ao trauma e à inflamação
+2. DCNT
+2.1 Obesidade: fisiopatologia, regulação da fome/saciedade e conduta
+2.2 Diabetes tipo 1 e 2: conduta, contagem de carboidratos e hipoglicemia
+2.3 Hipertensão (DASH, sódio), dislipidemias e síndrome metabólica
+2.4 Câncer: caquexia e efeitos colaterais do tratamento
+3. Gastro, fígado e pâncreas
+3.1 DRGE, gastrites e úlcera; constipação e diarreia
+3.2 Doença de Crohn e retocolite; doença celíaca; SII e dieta low FODMAP
+3.3 Esteatose, hepatites, cirrose (ascite e encefalopatia); colelitíase e pancreatites
+4. Renal e cardíaco
+4.1 Lesão renal aguda; DRC conservadora, hemodiálise e diálise peritoneal
+4.2 Insuficiência cardíaca: restrição hidrossalina
+5. Terapia nutricional
+5.1 Indicações da terapia enteral e parenteral; vias de acesso
+5.2 Fórmulas enterais (polimérica, oligomérica, monomérica), métodos de infusão e complicações
+5.3 Terapia nutricional domiciliar e programa Melhor em Casa (Canaã Clínico)
+5.4 Qualidade assistencial e segurança do paciente
+
+######## Saúde Pública, Políticas e Programas de Alimentação ########
+1. PNAE (alimentação escolar)
+1.1 Lei nº 11.947/2009 e suas alterações
+1.2 Resolução CD/FNDE nº 4/2026 (substituiu a nº 6/2020) e alterações posteriores
+1.3 Agricultura familiar: mínimo de 45% dos recursos do FNDE (Lei nº 15.226/2025, a partir de 2026; antes era 30%)
+1.4 Resoluções CFN nº 788, 789 e 790/2024: atribuições, RT e quadro técnico (revogaram a 465/2010)
+1.5 Cardápios por modalidade, restrição de ultraprocessados e açúcar, necessidades especiais
+1.6 CAE e teste de aceitabilidade
+2. Guias e políticas
+2.1 Guia Alimentar para a População Brasileira (2014): classificação NOVA e regra de ouro
+2.2 PNAN, SAN, soberania alimentar, LOSAN (Lei nº 11.346/2006) e SISAN
+2.3 SISVAN e marcadores de consumo alimentar
+2.4 Política Nacional de Promoção da Saúde
+2.5 Estratégia Intersetorial de Prevenção e Controle da Obesidade
+2.6 Plano de Ações Estratégicas para o Enfrentamento das DCNT
+2.7 Políticas de prevenção do câncer e Política de Saúde da Pessoa Idosa
+3. Programas
+3.1 Bolsa Família: condicionalidades de saúde
+3.2 Programa Saúde na Escola (PSE)
+3.3 Suplementação de ferro e de vitamina A; fortificação de farinhas e iodação do sal
+3.4 PAT (Programa de Alimentação do Trabalhador)
+4. Epidemiologia nutricional
+4.1 Transição demográfica, epidemiológica e nutricional
+4.2 Distúrbios nutricionais como problema de saúde pública (desnutrição, obesidade, carências)
+4.3 Inquéritos: POF, Vigitel, ENANI
+
+######## Alimentação Coletiva e Gestão de UAN ########
+1. Planejamento físico e gestão
+1.1 Estrutura e funções administrativas da UAN
+1.2 Planejamento físico: setores, fluxo unidirecional, pisos, iluminação, ventilação
+1.3 Dimensionamento de equipamentos e de pessoal; escalas
+1.4 Normas Regulamentadoras NR-7, NR-17 (ergonomia) e NR-24 (Canaã Clínico)
+2. Suprimentos e custos
+2.1 Compras, recebimento e armazenamento (seco, refrigerado, congelado)
+2.2 PEPS/PVPS e curva ABC
+2.3 Custos fixos e variáveis; custo por refeição
+2.4 Resto-ingestão e sobra limpa; redução do desperdício
+3. Cardápios
+3.1 Planejamento de cardápios: variedade, cor, textura, safra, custo
+3.2 Método AQPC
+
+######## Técnica Dietética ########
+1. Indicadores e cálculos
+1.1 Peso bruto, peso líquido e per capita
+1.2 Fator de correção (FC) e fator de cocção / índice de rendimento
+1.3 Percentual de aumento, de desperdício, de utilização e perdas na cocção (Redenção)
+1.4 Índice de absorção de óleo; ficha técnica de preparação
+2. Preparo e cocção
+2.1 Operações de pré-preparo
+2.2 Transmissão de calor; calor seco, úmido e misto
+2.3 Efeitos da cocção sobre os nutrientes
+3. Grupos de alimentos
+3.1 Carnes, aves e pescados: estrutura, colágeno, mioglobina, ponto
+3.2 Ovos, leite e derivados
+3.3 Cereais e leguminosas: gelatinização, retrogradação, remolho
+3.4 Hortaliças e frutas: pigmentos e pH
+3.5 Óleos e gorduras (ponto de fumaça); açúcares, caramelização e Maillard
+
+######## Higiene, Microbiologia e Controle Sanitário ########
+1. Microbiologia
+1.1 Fatores intrínsecos (Aa, pH, potencial redox, nutrientes) e extrínsecos (temperatura, umidade, gases)
+1.2 Curva de crescimento bacteriano; deteriorantes x patogênicos
+2. DTAs
+2.1 Infecção, intoxicação e toxinfecção
+2.2 Salmonella, S. aureus, E. coli, B. cereus, C. botulinum, C. perfringens
+2.3 Micotoxinas, vírus (norovírus, hepatite A) e parasitoses
+2.4 Investigação de surtos de DTA
+3. Boas práticas e legislação
+3.1 RDC Anvisa nº 216/2004: Boas Práticas para Serviços de Alimentação
+3.2 Manual de Boas Práticas e POPs; higiene de manipuladores, ambiente e utensílios
+3.3 APPCC: os 7 princípios
+3.4 Binômio tempo-temperatura; controle de pragas; potabilidade da água
+3.5 Vigilância Sanitária de Alimentos: histórico e atribuições
+
+######## Educação Alimentar e Nutricional ########
+1. Marco de Referência de EAN para as Políticas Públicas (2012): conceito e 9 princípios
+2. Papel educador do nutricionista no SUS, na escola e na assistência social
+3. Metodologias ativas e participativas; planejamento e avaliação de ações educativas
+4. Comunicação, aconselhamento nutricional e mudança de comportamento
+
+######## Situações Especiais e Padrões Alimentares ########
+1. Alergias (IgE e não IgE, APLV) e intolerância à lactose
+2. Doença celíaca e sensibilidade ao glúten; rotulagem
+3. Transtornos alimentares: anorexia, bulimia e compulsão
+4. Vegetarianismo e veganismo: proteínas, ferro, zinco e B12
+5. Nutrição e atividade física: hidratação e carboidratos no treino
+6. Alimentos funcionais e suplementação
+
+######## Bromatologia e Tecnologia de Alimentos ########
+1. Análise centesimal (umidade, cinzas, lipídios, proteína por Kjeldahl, carboidratos)
+2. Características organolépticas; aditivos, condimentos e pigmentos
+3. Bebidas: classificação e padrões de identidade
+4. Conservação por calor, frio, redução de umidade, salga e açúcar; embalagens
+5. Análise sensorial: testes discriminativos, afetivos e descritivos
+
+######## Ética e Legislação Profissional ########
+1. Lei nº 8.234/1991: atividades privativas e não privativas do nutricionista
+2. Lei nº 6.583/1978 com a redação da Lei nº 14.924/2024: agora “Conselho Federal de Nutrição” (CFN/CRN)
+3. Código de Ética e de Conduta (Res. CFN nº 599/2018)
+4. Res. CFN nº 600/2018: áreas de atuação e parâmetros numéricos
+5. Responsabilidade técnica
+6. Telenutrição (Res. CFN nº 760/2023) e cadastro no e-Nutricionista
+7. Prescrição de suplementos (Res. CFN nº 656/2020, alterada pela 731/2022) e fitoterapia (Res. 680/2021)
+8. Ética no serviço público
